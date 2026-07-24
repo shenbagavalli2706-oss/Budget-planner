@@ -106,6 +106,3 @@ You'll see a menu:
 - **Sign In** — create a new account and enter your initial budget figures
 - **Login** — access an existing account to view, add to, or edit your budget, and optionally export it to Excel
 
-## License
-
-Add a license of your choice (e.g. MIT) if you'd like others to be able to reuse this code.
